@@ -1,0 +1,44 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1024"
+    android:viewportHeight="1024">
+  <group android:scaleX="0.7211111"
+      android:scaleY="0.7211111"
+      android:translateX="142.7911"
+      android:translateY="142.7911">
+    <path
+        android:pathData="M0,0h1024v1024h-1024z"
+        android:fillColor="#ffffff"/>
+    <path
+        android:pathData="M846,511.5C846,696.2 696.2,846 511.5,846C326.8,846 177,696.2 177,511.5C177,326.8 326.8,177 511.5,177C696.2,177 846,326.8 846,511.5ZM295.1,511.5C295.1,631 392,727.9 511.5,727.9C631,727.9 727.9,631 727.9,511.5C727.9,392 631,295.1 511.5,295.1C392,295.1 295.1,392 295.1,511.5Z">
+      <aapt:attr name="android:fillColor">
+        <gradient
+            android:startX="812.2"
+            android:startY="138.1"
+            android:endX="181.8"
+            android:endY="897.1"
+            android:type="linear">
+          <item android:offset="0" android:color="#FF87F3E1"/>
+          <item android:offset="1" android:color="#FF529AF7"/>
+        </gradient>
+      </aapt:attr>
+    </path>
+  </group>
+</vector>

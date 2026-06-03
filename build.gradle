@@ -1,0 +1,34 @@
+buildscript {
+	ext.kotlin_version = "1.9.22"
+	repositories {
+		google()
+		mavenCentral()
+	}
+	dependencies {
+		classpath 'com.android.tools.build:gradle:8.11.1'
+		classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+	}
+}
+
+
+ext {
+	minSdkVersion = 21
+	compileSdkVersion = 36
+	targetSdkVersion = 36
+
+	pluginVersion = "1.0.1"
+	demoAppIncrVersion = "0"
+
+	demoAppVersionCode = 1
+
+}
+
+allprojects {
+	repositories {
+		google()
+		mavenCentral()
+		maven {
+			url = "https://openpay-plugin-store.s3.eu-west-1.amazonaws.com/maven/"
+		}
+	}
+}

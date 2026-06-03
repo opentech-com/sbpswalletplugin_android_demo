@@ -1,0 +1,78 @@
+
+apply plugin: 'com.android.application'
+apply plugin: 'kotlin-android'
+
+android {
+	compileSdk rootProject.ext.compileSdkVersion
+
+	defaultConfig {
+		applicationId "com.opentech.sbpswalletplugin.demoapp"
+		namespace "com.opentech.othf.demoapp"
+		minSdkVersion rootProject.ext.minSdkVersion
+		targetSdkVersion rootProject.ext.targetSdkVersion
+		versionCode rootProject.ext.demoAppVersionCode
+		versionName rootProject.ext.pluginVersion + "." + rootProject.ext.demoAppIncrVersion
+	}
+
+	signingConfigs {
+		plugin {
+			storeFile rootProject.file("demo_app.jks")
+			storePassword "demo_app"
+			keyAlias "demo_app"
+			keyPassword "demo_app"
+		}
+	}
+
+	flavorDimensions = ["environment"]
+
+	productFlavors {
+		pro {
+			dimension = "environment"
+		}
+	}
+
+	buildTypes {
+		debug {
+			signingConfig signingConfigs.plugin
+			minifyEnabled false
+		}
+		release {
+			signingConfig signingConfigs.plugin
+			minifyEnabled true
+			proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), "proguard-rules.pro"
+		}
+	}
+
+	compileOptions {
+		sourceCompatibility JavaVersion.VERSION_1_8
+		targetCompatibility JavaVersion.VERSION_1_8
+	}
+	kotlinOptions {
+		jvmTarget = '1.8'
+	}
+
+	buildFeatures {
+		viewBinding true
+	}
+
+	bundle {
+		language {
+			enableSplit = false
+		}
+		density {
+			enableSplit = false
+		}
+		abi {
+			enableSplit = true
+		}
+	}
+}
+
+
+dependencies {
+	implementation("androidx.appcompat:appcompat:1.7.0")
+
+	implementation("com.opentech.openpay:sbps-wallet-plugin:${rootProject.ext.pluginVersion}")
+}
+
+
